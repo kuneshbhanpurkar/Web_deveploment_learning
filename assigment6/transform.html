@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transform</title>
+
+    <style>
+        .container{
+            width: 80vw;
+            height: 80vh;
+            background-color: aqua;
+
+        }
+        #box{
+            width: 10vw;
+            height: 10vh;
+            background-color: red;
+           /* transform: rotateX(80deg); */
+            transform: translateX(300px); 
+            /*transform: skew(30deg); */
+            /* transform: scale(0.5) translate(100px,900px); */
+
+
+        }
+        #box1{
+          
+            background-color: red;
+            width: 90px;
+            height: 90px;
+
+            /* transition : transform 0.6s  ease-in-out ,background-color 0.2s ease-in-out ; */
+            transition: all 2s ease;
+
+        }
+
+        #box1:hover{
+
+            transform: translate(400px) rotate(720deg) ;
+            background-color: blueviolet;
+
+             
+           
+
+        }
+         #box2{
+            transform: rotate(130deg)  translate(100px)  ;
+            background-color: red;
+            
+            width: 10vw;
+            height: 10vh;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="box1"> box1 </div>
+         <!-- <div id="box2"> box1 </div> -->
+    </div>
+</body>
+</html>

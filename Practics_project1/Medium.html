@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- <link rel="stylesheet" href="Medium.css" /> -->
+  <link rel="stylesheet" href="medium2.css">
+  <title>Medium</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body>
+  <div class="container">
+    
+      <!-- <div class="position-navbar">
+      </div> -->
+       <div id="navbar" class="position-navbar">
+      <div class="box" id="navbar-left">
+        <div id="menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+            <path fill="currentColor"
+              d="M20.6 17.51a.5.5 0 0 1 0 .98l-.1.01h-17a.5.5 0 0 1 0-1h17zm0-6a.5.5 0 0 1 0 .98l-.1.01h-17a.5.5 0 0 1 0-1h17zm0-6a.5.5 0 0 1 0 .98l-.1.01h-17a.5.5 0 0 1 0-1h17z">
+            </path>
+          </svg>
+        </div>
+        <h1>Medium</h1>
+        <div id="search-bar">
+          <i class="fa-solid fa-magnifying-glass" id="search"></i>
+          <input  type ="search" id="searchb ar" id="searchb ar" />
+            
+        </div>
+      </div>
+
+      <div class="box" id="navbar-right">
+        <div id="QR">
+          <i class="fa-solid fa-qrcode"></i>
+          <h4>Get app</h4>
+        </div>
+        <i class="fa-regular fa-pen-to-square"></i>
+        <h4>write</h4>
+
+        <i class="fa-solid fa-bell"></i>
+        <i class="fa-thin fa-circle-user"></i>
+        <i class="fa-regular fa-circle-user"></i>
+      </div>
+
+      <!-- <div id="cuts-option">
+          <div id="msg-top">
+            <svg    xmlns="http://www.w3.org/2000/svg" width="20" height="20 " fill="none" viewBox="0 0 64 64" role="presentation" aria-hidden="true" focusable="false" class="lm kl"><path fill="#FFC017" d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194"></path></svg>
+            <span>Get unlimited access to the best of Medium for less than $1/week.</span>
+          </div>
+          <div id="cross-sign">
+            <i class="fa-solid fa-x"></i>
+          </div>
+        </div> -->
+    </div>
+
+
+
+
+
+
+
+    <div id="left-sidebar">
+      <div id="navigation">
+        <div class="side-nav">
+          <i class="fa-regular fa-house"></i>
+          <a href="#">Home</a>
+        </div>
+        <div class="side-nav">
+          <i class="fa-regular fa-bookmark"></i>
+          <a href="#">Library</a>
+        </div>
+        <div class="side-nav">
+          <i class="fa-regular fa-user"></i>
+          <a href="#">Profile</a>
+        </div>
+        <div class="side-nav">
+          <i class="fa-regular fa-file-lines" ></i>
+          <a href="#">Stories</a>
+        </div>
+        <div class="side-nav">
+          <i class="fa-solid fa-signal"></i>
+          <a href="#">Stats</a>
+        </div>
+        <hr class="sidebar-divider" />
+
+        <div class="sidebar-bottom">
+          <div>
+            <i class="fa-solid fa-user-group"></i>
+            <a href="#">followers</a>
+          </div>
+
+          <div id="finds">
+            <i class="fa-solid fa-plus" id="plus"></i>
+            <p>find writies and publications to follow</p>
+          </div>
+        </div>
+
+        <a id="bottom-suggestions" href="#">See suggestions</a>
+      </div>
+    </div>
+
+
+    <!-- main page content -->
+
+    <div id="center-main">
+      <div id="cuts-option">
+        <div id="msg-top">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20 " fill="none" viewBox="0 0 64 64"
+            role="presentation" aria-hidden="true" focusable="false" class="lm kl">
+            <path fill="#FFC017"
+              d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194">
+            </path>
+          </svg>
+          <span>Get unlimited access to the best of Medium for less than
+            $1/week.</span>
+        </div>
+        <div id="cross-sign">
+          <i class="fa-solid fa-x"></i>
+        </div>
+      </div>
+
+      <div id="features">
+        <div class="fe"><a href="#">for you</a></div>
+        <div class="fe"><a href="#">Feature</a></div>
+      </div>
+
+      <hr class="break-line-of-fe" />
+
+      <div class="conts">
+
+        <div class="a1">
+          <div class="a2">
+            <img src="
+           https://miro.medium.com/v2/resize:fill:96:96/1*BrMOCWJH_ixBXor71fTzOw.png" alt="" class="img1" />
+          </div>
+
+          <div class="a3">
+            <p>Mona Lazar</p>
+            <li>may26</li>
+          </div>
+        </div>
+        <div class="contain-inside-main">
+
+          <div class="article-inside-that-contain">
+            <!--  -->
+            <div class="a4">
+              <h2> 5 Assets Every Adult Should Own (And Most Never Do)</h2>
+            </div>
+            <div class="a5">
+              <h3>If this is weak, you are screwed</h3>
+            </div>
+
+            <div class="a6">
+              <span>
+                <div class="a7">
+                  <div class="temp" id="aa1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15 " fill="none" viewBox="0 0 64 64"
+                      role="presentation" aria-hidden="true" focusable="false" class="lm kl">
+                      <path fill="#FFC017"
+                        d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194">
+                      </path>
+                    </svg>
+
+                    <i class="fa-solid fa-hands-clapping"></i>
+                    <span class="aa2">5.6K</span>
+
+                    <i class="fa-regular fa-comment"></i>
+                    <span class="aa2">103</span>
+                    <i class="fa-solid fa-repeat"></i>
+                    <span class="aa2">11</span>
+                  </div>
+
+                  <div class="temp" id="dislike">
+                    <i class="fa-regular fa-thumbs-down"></i>
+                    <i class="fa-regular fa-bookmark"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                  </div>
+
+                </div>
+
+              </span>
+
+
+            </div>
+            <!--  -->
+             
+          </div>
+
+
+          <div class="a8">
+            <img src="https://miro.medium.com/v2/da:true/resize:fill:200:134/0*8ox3Vd_i5uPtVovb
+
+"   alt="">
+          </div>
+
+        </div>
+      </div>
+      <hr class="break-line-of-fe" />
+
+      <div class="conts">
+
+        <div class="a1">
+          <div class="a2">
+            <img src="
+https://miro.medium.com/v2/resize:fill:96:96/1*BrMOCWJH_ixBXor71fTzOw.png" alt="" class="img1" />
+          </div>
+
+          <div class="a3">
+            <p>Mona Lazar</p>
+            <li>may26</li>
+          </div>
+        </div>
+        <div class="contain-inside-main">
+          <div class="article-inside-that-contain">
+            <div class="a4">
+              <h2> 5 Assets Every Adult Should Own (And Most Never Do)</h2>
+            </div>
+            <div class="a5">
+              <h3>If this is weak, you are screwed</h3>
+            </div>
+
+            <div class="a6">
+              <span>
+                <div class="a7">
+                  <div class="temp" id="aa1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15 " fill="none" viewBox="0 0 64 64"
+                      role="presentation" aria-hidden="true" focusable="false" class="lm kl">
+                      <path fill="#FFC017"
+                        d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194">
+                      </path>
+                    </svg>
+
+                    <i class="fa-solid fa-hands-clapping"></i>
+                    <span class="aa2">5.6K</span>
+
+                    <i class="fa-regular fa-comment"></i>
+                    <span class="aa2">103</span>
+                    <i class="fa-solid fa-repeat"></i>
+                    <span class="aa2">11</span>
+                  </div>
+
+                  <div class="temp" id="dislike">
+                    <i class="fa-regular fa-thumbs-down"></i>
+                    <i class="fa-regular fa-bookmark"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                  </div>
+
+                </div>
+
+              </span>
+
+
+            </div>
+          </div>
+
+
+          <div class="a8">
+            <img src="https://miro.medium.com/v2/resize:fill:200:134/1*YndPcDMSUuUYytzxaB5ANw.png"   alt="">
+
+ 
+          </div>
+
+        </div>
+      </div>
+      <hr class="break-line-of-fe" />
+
+
+      <div class="conts">
+
+        <div class="a1">
+          <div class="a2">
+            <img src="
+https://miro.medium.com/v2/resize:fill:96:96/1*BrMOCWJH_ixBXor71fTzOw.png" alt="" class="img1" />
+          </div>
+
+          <div class="a3">
+            <p>Mona Lazar</p>
+            <li>may26</li>
+          </div>
+        </div>
+        <div class="contain-inside-main">
+          <div class="article-inside-that-contain">
+            <div class="a4">
+              <h2>Stop Asking Emotionally Immature Parents for Ketchup</h2>
+            </div>
+            <div class="a5">
+              <h3>You tell yourself it’s the flight.The expense.The crowds. <br>The logistics</h3>
+            </div>
+
+            <div class="a6">
+              <span>
+                <div class="a7">
+                  <div class="temp" id="aa1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15 " fill="none" viewBox="0 0 64 64"
+                      role="presentation" aria-hidden="true" focusable="false" class="lm kl">
+                      <path fill="#FFC017"
+                        d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194">
+                      </path>
+                    </svg>
+
+                    <i class="fa-solid fa-hands-clapping"></i>
+                    <span class="aa2">5.6K</span>
+
+                    <i class="fa-regular fa-comment"></i>
+                    <span class="aa2">103</span>
+                    <i class="fa-solid fa-repeat"></i>
+                    <span class="aa2">11</span>
+                  </div>
+
+                  <div class="temp" id="dislike">
+                    <i class="fa-regular fa-thumbs-down"></i>
+                    <i class="fa-regular fa-bookmark"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                  </div>
+
+                </div>
+
+              </span>
+
+
+            </div>
+          </div>
+
+
+          <div class="a8">
+            <img src="
+https://miro.medium.com/v2/resize:fit:4000/format:webp/1*TbxkgcK2rUopGmzGRSoCew.jpeg
+
+
+" alt="">
+          </div>
+
+        </div>
+      </div>
+      <hr class="break-line-of-fe" />
+
+
+      <div class="conts">
+
+        <div class="a1">
+          <div class="a2">
+            <img src="
+https://miro.medium.com/v2/resize:fill:96:96/1*BrMOCWJH_ixBXor71fTzOw.png" alt="" class="img1" />
+          </div>
+
+          <div class="a3">
+            <p>Mona Lazar</p>
+            <li>may26</li>
+          </div>
+        </div>
+        <div class="contain-inside-main">
+          <div class="article-inside-that-contain">
+            <div class="a4">
+              <h2> 5 Assets Every Adult Should Own (And Most Never Do)</h2>
+            </div>
+            <div class="a5">
+              <h3>If this is weak, you are screwed</h3>
+            </div>
+
+            <div class="a6">
+              <span>
+                <div class="a7">
+                  <div class="temp" id="aa1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15 " fill="none" viewBox="0 0 64 64"
+                      role="presentation" aria-hidden="true" focusable="false" class="lm kl">
+                      <path fill="#FFC017"
+                        d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194">
+                      </path>
+                    </svg>
+
+                    <i class="fa-solid fa-hands-clapping"></i>
+                    <span class="aa2">5.6K</span>
+
+                    <i class="fa-regular fa-comment"></i>
+                    <span class="aa2">103</span>
+                    <i class="fa-solid fa-repeat"></i>
+                    <span class="aa2">11</span>
+                  </div>
+
+                  <div class="temp" id="dislike">
+                    <i class="fa-regular fa-thumbs-down"></i>
+                    <i class="fa-regular fa-bookmark"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                  </div>
+
+                </div>
+
+              </span>
+
+
+            </div>
+          </div>
+
+
+          <div class="a8">
+            <img src="
+https://miro.medium.com/v2/da:true/resize:fill:200:134/0*lvDztDX06oNajt1b" width="90%" height="90%" alt="">
+          </div>
+
+        </div>
+      </div>
+      <hr class="break-line-of-fe" />
+
+
+      <div class="conts">
+
+        <div class="a1">
+          <div class="a2">
+            <img src="
+https://miro.medium.com/v2/resize:fill:96:96/1*BrMOCWJH_ixBXor71fTzOw.png" alt="" class="img1" />
+          </div>
+
+          <div class="a3">
+            <p>Mona Lazar</p>
+            <li>may26</li>
+          </div>
+        </div>
+        <div class="contain-inside-main">
+          <div class="article-inside-that-contain">
+            <div class="a4">
+              <h2> 5 Assets Every Adult Should Own (And Most Never Do)</h2>
+            </div>
+            <div class="a5">
+              <h3>If this is weak, you are screwed</h3>
+            </div>
+
+            <div class="a6">
+              <span>
+                <div class="a7">
+                  <div class="temp" id="aa1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15 " fill="none" viewBox="0 0 64 64"
+                      role="presentation" aria-hidden="true" focusable="false" class="lm kl">
+                      <path fill="#FFC017"
+                        d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194">
+                      </path>
+                    </svg>
+
+                    <i class="fa-solid fa-hands-clapping"></i>
+                    <span class="aa2">5.6K</span>
+
+                    <i class="fa-regular fa-comment"></i>
+                    <span class="aa2">103</span>
+                    <i class="fa-solid fa-repeat"></i>
+                    <span class="aa2">11</span>
+                  </div>
+
+                  <div class="temp" id="dislike">
+                    <i class="fa-regular fa-thumbs-down"></i>
+                    <i class="fa-regular fa-bookmark"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                  </div>
+
+                </div>
+
+              </span>
+
+
+            </div>
+          </div>
+
+
+          <div class="a8">
+            <img src="https://miro.medium.com/v2/da:true/resize:fill:200:134/0*lvDztDX06oNajt1b
+"  alt="">
+          </div>
+
+        </div>
+      </div>
+      <hr class="break-line-of-fe" />
+
+
+      <div class="conts">
+
+        <div class="a1">
+          <div class="a2">
+            <img src="
+                   https://miro.medium.com/v2/resize:fill:96:96/1*BrMOCWJH_ixBXor71fTzOw.png" alt="" class="img1" />
+          </div>
+
+          <div class="a3">
+            <p>Mona Lazar</p>
+            <li>may26</li>
+          </div>
+        </div>
+        <div class="contain-inside-main">
+          <div class="article-inside-that-contain">
+            <div class="a4">
+              <h2> 5 Assets Every Adult Should Own (And Most Never Do)</h2>
+            </div>
+            <div class="a5">
+              <h3>If this is weak, you are screwed</h3>
+            </div>
+
+            <div class="a6">
+              <span>
+                <div class="a7">
+                  <div class="temp" id="aa1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15 " fill="none" viewBox="0 0 64 64"
+                      role="presentation" aria-hidden="true" focusable="false" class="lm kl">
+                      <path fill="#FFC017"
+                        d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194">
+                      </path>
+                    </svg>
+
+                    <i class="fa-solid fa-hands-clapping"></i>
+                    <span class="aa2">5.6K</span>
+
+                    <i class="fa-regular fa-comment"></i>
+                    <span class="aa2">103</span>
+                    <i class="fa-solid fa-repeat"></i>
+                    <span class="aa2">11</span>
+                  </div>
+
+                  <div class="temp" id="dislike">
+                    <i class="fa-regular fa-thumbs-down"></i>
+                    <i class="fa-regular fa-bookmark"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                  </div>
+
+                </div>
+
+              </span>
+
+
+            </div>
+          </div>
+
+
+          <div class="a8">
+            <img src= " 
+       https://miro.medium.com/v2/da:true/resize:fill:200:134/0*lvDztDX06oNajt1b" width="90%" height="90%" alt="">
+          </div>
+
+        </div>
+      </div>
+      <hr class="break-line-of-fe" />
+
+       <div class="conts">
+
+        <div class="a1">
+          <div class="a2">
+            <img src="
+https://miro.medium.com/v2/resize:fill:96:96/1*BrMOCWJH_ixBXor71fTzOw.png" alt="" class="img1" />
+          </div>
+
+          <div class="a3">
+            <p>Mona Lazar</p>
+            <li>may26</li>
+          </div>
+        </div>
+        <div class="contain-inside-main">
+          <div class="article-inside-that-contain">
+            <div class="a4">
+              <h2> 5 Assets Every Adult Should Own (And Most Never Do)</h2>
+            </div>
+            <div class="a5">
+              <h3>If this is weak, you are screwed</h3>
+            </div>
+
+            <div class="a6">
+              <span>
+                <div class="a7">
+                  <div class="temp" id="aa1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15 " fill="none" viewBox="0 0 64 64"
+                      role="presentation" aria-hidden="true" focusable="false" class="lm kl">
+                      <path fill="#FFC017"
+                        d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194">
+                      </path>
+                    </svg>
+
+                    <i class="fa-solid fa-hands-clapping"></i>
+                    <span class="aa2">5.6K</span>
+
+                    <i class="fa-regular fa-comment"></i>
+                    <span class="aa2">103</span>
+                    <i class="fa-solid fa-repeat"></i>
+                    <span class="aa2">11</span>
+                  </div>
+
+                  <div class="temp" id="dislike">
+                    <i class="fa-regular fa-thumbs-down"></i>
+                    <i class="fa-regular fa-bookmark"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                  </div>
+
+                </div>
+
+              </span>
+
+
+            </div>
+          </div>
+
+
+          <div class="a8">
+            <img src="https://miro.medium.com/v2/da:true/resize:fill:200:134/0*lvDztDX06oNajt1b
+"  alt="">
+          </div>
+
+        </div>
+      </div>
+      <hr class="break-line-of-fe" />
+
+
+      <div class="conts">
+
+        <div class="a1">
+          <div class="a2">
+            <img src="
+                   https://miro.medium.com/v2/resize:fill:96:96/1*BrMOCWJH_ixBXor71fTzOw.png" alt="" class="img1" />
+          </div>
+
+          <div class="a3">
+            <p>Mona Lazar</p>
+            <li>may26</li>
+          </div>
+        </div>
+        <div class="contain-inside-main">
+          <div class="article-inside-that-contain">
+            <div class="a4">
+              <h2> 5 Assets Every Adult Should Own (And Most Never Do)</h2>
+            </div>
+            <div class="a5">
+              <h3>If this is weak, you are screwed</h3>
+            </div>
+
+            <div class="a6">
+              <span>
+                <div class="a7">
+                  <div class="temp" id="aa1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15 " fill="none" viewBox="0 0 64 64"
+                      role="presentation" aria-hidden="true" focusable="false" class="lm kl">
+                      <path fill="#FFC017"
+                        d="m39.637 40.831-5.771 15.871a1.99 1.99 0 0 1-3.732 0l-5.771-15.87a2.02 2.02 0 0 0-1.194-1.195L7.298 33.866a1.99 1.99 0 0 1 0-3.732l15.87-5.771a2.02 2.02 0 0 0 1.195-1.194l5.771-15.871a1.99 1.99 0 0 1 3.732 0l5.771 15.87a2.02 2.02 0 0 0 1.194 1.195l15.871 5.771a1.99 1.99 0 0 1 0 3.732l-15.87 5.771a2.02 2.02 0 0 0-1.195 1.194">
+                      </path>
+                    </svg>
+
+                    <i class="fa-solid fa-hands-clapping"></i>
+                    <span class="aa2">5.6K</span>
+
+                    <i class="fa-regular fa-comment"></i>
+                    <span class="aa2">103</span>
+                    <i class="fa-solid fa-repeat"></i>
+                    <span class="aa2">11</span>
+                  </div>
+
+                  <div class="temp" id="dislike">
+                    <i class="fa-regular fa-thumbs-down"></i>
+                    <i class="fa-regular fa-bookmark"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                  </div>
+
+                </div>
+
+              </span>
+
+
+            </div>
+          </div>
+
+
+          <div class="a8">
+            <img src= " 
+       https://miro.medium.com/v2/da:true/resize:fill:200:134/0*lvDztDX06oNajt1b" width="90%" height="90%" alt="">
+          </div>
+
+        </div>
+      </div>
+                      
+                      
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+    <div id="right-sidebar">
+
+      <div class="rs-top">
+         <div class="rpart1">
+
+           <h2>Staff Picks</h2>
+           <div>
+          
+          <div class="right-profile">
+            <div class="a2">
+              <img
+                src="https://miro.medium.com/v2/resize:fill:25:25/1*avCZnJBv6X1r6_vcOP6SGg.jpeg"
+                alt=""
+                class="img1"
+              />
+            </div>
+
+            <div class="rprofile">
+              <p > KYO -japanese writer,Tokyo</p>
+              
+            </div>     
+        </div>
+
+        <div>
+          <h4 class="rprofile-bottom">The Carp Flies for Boys. The Doll Sits for Girls.</h4>
+        </div>
+
+        <div>
+          <h5 class="rh5">6d ago</h5>
+        </div>
+
+        <div class="right-profile">
+            <div class="a2">
+              <img
+                src="https://miro.medium.com/v2/resize:fill:25:25/0*eEYQMgaB3YZ6h3dQ.jpg"
+                alt=""
+                class="img1"
+              />
+            </div>
+
+            <div class="rprofile">
+              <p >japanese writer</p>
+              
+            </div>     
+        </div>
+
+        <div>
+          <h4 class="rprofile-bottom">Gatori Fishing in America</h4>
+        </div>
+
+        <div>
+          <h5 class="rh5">1d ago</h5>
+        </div>
+
+
+        <div class="right-profile">
+            <div class="a2">
+              <img
+                src="https://miro.medium.com/v2/resize:fill:25:25/1*WpI03jobHkDW788i8wwHYw.jpeg    "
+                alt=""
+                class="img1"
+              />
+            </div>
+
+            <div class="rprofile">
+              <p >japanese writer</p>
+              
+            </div>     
+        </div>
+
+        <div>
+          <h4 class="rprofile-bottom">Gatori Fishing in America</h4>
+        </div>
+
+        <div>
+          <h5 class="rh5">10d ago</h5>
+        </div>
+
+
+
+        <div>
+
+        </div>
+           <p class="r-p">see the full list</p>
+        </div>
+
+      </div>
+
+
+      <div class="rs-bottom">
+        <div>
+          <h3>Recommended topics</h3>
+        </div>
+
+         <div class="list-of-topics">
+
+          <div class="topics" id="programming">
+             <i class="fa-solid fa-plus"></i>
+             <span>programming</span>
+          </div>
+
+           <div class="topics" id="writing">
+             <i class="fa-solid fa-plus"></i>
+             <span>writing</span>
+          </div>
+
+          <div class="topics" id="communication">
+             <i class="fa-solid fa-plus"></i>
+             <span>communication</span>
+          </div>
+
+            <div class="topics" id="data-science">
+             <i class="fa-solid fa-plus"></i>
+             <span>Data science</span>
+          </div>
+           <div class="topics" id="tech">
+             <i class="fa-solid fa-plus"></i>
+             <span>Technology</span>
+          </div>
+          <div class="topics" id="cyber">
+             <i class="fa-solid fa-plus"></i>
+             <span>cyber security</span>
+          </div>
+
+         </div>
+
+
+
+         <div id="see-topics">
+            <span> see more topics</span>
+            </div>
+
+           
+              
+            <div class="bottom-leftside">
+            
+               <div id="who-follow">
+               <span>who to follow</span>
+              </div>
+
+            <div class="right-profile-bottom">
+
+            <div class="following-names">
+               <div class="part1-following-N">
+                
+                  <div class="follwers-photo">
+              <img
+                src="https://miro.medium.com/v2/resize:fill:40:40/1*7XRbajLVaZH4CPtE-Xxckw.jpeg"   class="follwers-photo"  alt=""
+               
+              />
+            </div>
+             <div class="contain-profile">
+               <div class="rprofile">
+              <p >japanese writer</p>
+              
+            </div> 
+            <div>
+              <p id="p1">Former Detective & Fugitive Hunter ❖ MS in Psychology</p>
+            </div>
+
+             </div>
+
+
+             
+               </div>
+
+
+
+               <div class="follow-button">
+                <button class="profile-b">follow</button>
+               </div>
+            </div>
+            
+            
+
+            <div class="following-names">
+               <div class="part1-following-N">
+                
+                  <div class="follwers-photo">
+              <img
+                src="https://miro.medium.com/v2/resize:fill:40:40/1*5BY7zbvmmtuh7kZ5YBL_ZA@2x.jpeg
+"   class="follwers-photo"  alt=""
+               
+              />
+            </div>
+             <div class="contain-profile">
+               <div class="rprofile">
+              <p >japanese writer</p>
+              
+            </div> 
+            <div>
+              <p id="p1">Former Detective & Fugitive Hunter ❖ MS in Psychology</p>
+            </div>
+
+             </div>
+
+
+             
+               </div>
+
+
+
+               <div class="follow-button">
+                <button class="profile-b">follow</button>
+               </div>
+            </div>
+            
+            <div class="following-names">
+               <div class="part1-following-N">
+                
+                  <div class="follwers-photo">
+              <img
+                src="https://miro.medium.com/v2/resize:fill:64:64/1*2wAT1nOs25YxaYs5WrsQVA@2x.jpeg
+"   class="follwers-photo"  alt=""
+               
+              />
+            </div>
+             <div class="contain-profile">
+               <div class="rprofile">
+              <p >japanese writer</p>
+              
+            </div> 
+            <div>
+              <p id="p1">Former Detective & Fugitive Hunter ❖ MS in Psychology</p>
+            </div>
+
+             </div>
+
+
+             
+               </div>
+
+
+
+               <div class="follow-button">
+                <button class="profile-b">follow</button>
+               </div>
+            </div>  
+        </div>
+
+
+
+    </div>
+
+    <div class="suggestion">
+       <a href="#">see more suggestion</a>
+    </div>
+
+    <div class="reading-sec">Reading list</div>
+    <div class="read-sec">
+      <p> click the <i class="fa-regular fa-bookmark"></i> on any story to easily add it to your reading list or a custom list that you can share.</p>
+
+    </div>
+  </div>
+</body>
+
+</html>

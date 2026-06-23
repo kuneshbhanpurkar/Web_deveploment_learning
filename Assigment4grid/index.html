@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style> 
+
+
+           
+
+        .container{
+            height: 100vh;
+            width: 100vw;
+            
+            display: grid;
+            grid-template-columns: 200px   1fr 200px;
+            grid-template-rows: 200px   1fr 200px;
+            grid-template-areas:
+            "navbar navbar"
+            " sidebar main"
+             "footer footer " ;
+
+            
+        }
+
+        #navbar{
+          grid-area: navbar;
+            background-color: aqua;
+
+        }
+        #sidebar{ 
+            grid-area: sidebar;
+            background-color: crimson;
+        }
+        #main{
+            grid-area: main;
+            background-color: yellow;
+        }
+        #footer{
+            grid-area: footer;
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+      <div  id="navbar">navbar</div>
+      <div id="sidebar">sidebar</div>
+      <div id="main">yellow</div>
+       
+      <div  id="footer">footer</div>
+    </div>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+
+        
+
+        .container{
+         
+            display:grid;
+            grid-template-columns:200px  1fr 200px ;
+            grid-template-rows: 100px  1fr 100px;
+            height: 100vh;
+            width: 100vw;
+            
+            border: 2px dotted black;
+           
+            grid-template-areas: 
+            "navbar navbar navbar "
+            "sider main Sright"
+            "footer footer footer"
+             ;
+              
+        }
+        
+
+        ul{
+            list-style-type: none;
+            display: flex;
+
+            gap: 20px;
+            justify-content: end;
+            padding-right: 10px;
+        }
+        
+        .navbar{
+            grid-area: navbar;
+            background-color: rgb(73, 17, 143);
+            border: 2px solid black;
+             
+             
+        }
+        a{
+             text-decoration: none;
+            color: black;
+            border: 20px;
+        }
+        a:hover{
+            color: rgb(247, 251, 255);
+            
+        }
+        .main{
+            grid-area: main;
+            background-color: rgba(216, 216, 32, 0.922);
+             border: 2px solid black;
+        }
+        .sider{
+            grid-area: sider;
+            background-color: rgba(197, 26, 55, 0.751);
+             border: 2px solid black;
+        }
+        .footer{
+            grid-area: footer;
+            background-color: blueviolet;
+             border: 2px solid black;
+        }
+        .Sright{
+            grid-area: Sright;
+            background-color: pink;
+             border: 2px solid black;
+        }
+
+
+        
+
+       
+        
+      
+    </style>
+  </head>
+  <body>
+     <div class="container">
+        <div class="navbar">navbar</div>
+        <div class="sider">sider</div>
+        <div class="main">main</div>
+         
+        <div class="Sright">sider</div>
+        <div class="footer">footer</div>
+         
+      
+        
+     </div>
+  </body>
+</html> -->
+
+ 

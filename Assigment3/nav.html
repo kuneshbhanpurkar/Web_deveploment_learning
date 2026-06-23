@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #121214;
+        }
+
+        
+
+        nav {
+            height: 5vh;
+            width: 100%;
+            position: sticky;
+             background-color:  #1e1e24;
+            border-bottom: 1px solid #2a2a35;
+             color: #fff;
+
+
+
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            font-weight: bold;
+           
+        }
+
+        .container {
+            padding: 20px 20px;
+            height: 80vh;
+            width: 80vw;
+            margin-left: 100px;
+            margin-top: 20px;
+            
+           
+          background-color: #232936;
+            border-radius: 50px;
+            position: relative;
+            box-shadow: 5em 5em 5em rgba(11, 11, 11, 0.733);
+            border: 2px solid rgb(117, 109, 96);
+        }
+
+        .child{
+
+            height: 8vh;
+            width: 10vw;
+            position: absolute;
+            border-radius: 20px;
+            font-weight: bold;
+            background-color: rgb(238, 234, 227);
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: rgba(128, 128, 128, 0.589);
+        }
+        
+
+        
+
+        #a {
+            left: 10%;
+            top: 10%; 
+            
+        }
+
+        #b {
+            left:80% ;
+            top: 10%; 
+           
+        }
+
+        #c {
+           left: 45%;
+            top: 40%;
+          
+        }
+
+        #d {
+            left: 10%;
+            top: 80%; 
+            
+        }
+
+        #e {
+
+             left:80% ;
+            top: 80%; 
+            
+            
+        }
+    </style>
+</head>
+<body  class="yashu">
+    <nav class="navigation"> navigation</nav>
+
+    <div class="container">
+        <button  class="child" id="a">A</button>
+        <button  class="child"  id="b">B</button>
+        <button class="child"  id="c">C</button>
+        <button  class="child " id="d">D</button>
+        <button  class="child" id="e">E</button>
+    </div>
+</body>
+</html>

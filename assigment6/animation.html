@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+           border-bottom-left-radius: 50%;
+           border-bottom: 2px solid black;
+           width: 102px;
+           height: 115px;
+           position: absolute;
+        }
+        .box{
+            position: absolute;
+            width: 100px;
+            height: 100px ;
+            border: 2px solid black ;
+            margin: 10px;
+            background-color: aqua;
+            border-radius: 50%;
+          
+            animation-name: anime;
+            animation-duration:2s;
+            animation-direction: alternate;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count:infinite;   
+        }
+        .box1{
+            position: absolute;
+             width: 100px;
+            height: 100px;
+            border: 2px solid black ;
+            margin: 10px;
+            background-color: aqua;
+            border-radius: 50%;
+            animation-delay: 1s;
+          
+            animation-name: anime;
+            animation-duration:2s;
+            animation-direction: alternate;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count:infinite;   
+
+        }
+
+ 
+        @keyframes anime{
+            from{
+                transform: translate(0px,0px)  ;
+                 
+                
+
+            }
+            50%{
+                transform: translateX(80px)
+            }
+             
+            to{
+                transform: translate(100px,99vh) ;
+                 opacity: 0%;
+                
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    <div class="box1"></div>
+
+    </div>
+    
+
+    
+     
+     
+     
+     
+</body>
+</html>
